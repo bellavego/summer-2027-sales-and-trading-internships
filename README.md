@@ -2,7 +2,7 @@
 
 Summer 2027 internships still open in sales and trading, at trading firms and at hedge funds, for current juniors (class of 2028). MBA programs are left out, and master's and PhD roles have their own section.
 
-**40 jobs free to open, no account needed.** Click a title, then Apply on its page opens the original posting (it asks for your email the first time). Updated December 31, 2026, once a day. [Search and filter](https://www.bellavego.com/internships/2027-summer/sales-trading?utm_source=github&utm_medium=list&utm_campaign=summer-2027-sales-and-trading-internships&utm_content=summer-2027-sales-and-trading-internships.top-search).
+**40 jobs free to read in full.** Click a title, then Apply on its page opens the original posting (with a free account: one click with Google, no card). Updated December 31, 2026, once a day. [Search and filter](https://www.bellavego.com/internships/2027-summer/sales-trading?utm_source=github&utm_medium=list&utm_campaign=summer-2027-sales-and-trading-internships&utm_content=summer-2027-sales-and-trading-internships.top-search).
 
 **Get the ones that fit you by email, free.** [Make a free account](https://www.bellavego.com/sign-up?utm_source=github&utm_medium=list&utm_campaign=summer-2027-sales-and-trading-internships&utm_content=summer-2027-sales-and-trading-internships.top-account) with Google and say what you want: the work, the city, your class year. We email you new jobs that fit, and you can open every job here up to 3 days early. No card.
 
@@ -18,7 +18,7 @@ Jump to: [Sales and trading (14)](#sales-and-trading-14) · [Hedge funds and qua
 
 **Every job on this list is free today.** With a free account you see the next ones up to 3 days before they open here: [see today's roles](https://www.bellavego.com/internships/2027-summer/sales-trading?utm_source=github&utm_medium=list&utm_campaign=summer-2027-sales-and-trading-internships&utm_content=summer-2027-sales-and-trading-internships.top-new). Sign in with Google, no card.
 
-**Closest lists:** [Quant Internships and New Grad Jobs 2027](https://github.com/bellavego/quant-internships-new-grad-2027) · [Summer 2027 Private Equity, Hedge Fund and Asset Management Internships](https://github.com/bellavego/summer-2027-private-equity-internships) · [Summer 2027 Finance Internships in New York City](https://github.com/bellavego/summer-2027-finance-internships-nyc) · [Summer 2027 Asset Management and Equity Research Internships](https://github.com/bellavego/summer-2027-asset-management-internships)
+**Closest lists:** [Quant Internships and New Grad Jobs 2027](https://github.com/bellavego/quant-internships-new-grad-2027) · [Summer 2027 Private Equity, Hedge Fund and Asset Management Internships](https://github.com/bellavego/summer-2027-private-equity-internships) · [Summer 2027 Finance Internships in New York City](https://github.com/bellavego/summer-2027-finance-internships-nyc) · [Summer 2027 Asset Management and Equity Research Internships](https://github.com/bellavego/summer-2027-asset-management-internships) · [Summer 2028 Private Equity, Hedge Fund and Asset Management Internships](https://github.com/bellavego/summer-2028-private-equity-internships)
 
 **Want more than this list?** [Every summer 2027 finance and law internship on our board](https://github.com/bellavego/summer-2027-internships-finance-law).
 
