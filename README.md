@@ -1,26 +1,26 @@
 # Summer 2027 Sales and Trading and Hedge Fund Internships
 
-Summer 2027 internships still open in sales and trading, at trading firms and at hedge funds, for current juniors (class of 2028). MBA programs are left out, and master's and PhD roles have their own section.
+Summer 2027 internships still open in sales and trading, at trading firms and at hedge funds, for current juniors (class of 2028).
 
-**40 jobs free to read in full.** Click a title, then Apply on its page opens the original posting (with a free account: one click with Google, no card). Updated December 31, 2026, once a day. [Search and filter](https://www.bellavego.com/internships/2027-summer/sales-trading?utm_source=github&utm_medium=list&utm_campaign=summer-2027-sales-and-trading-internships&utm_content=summer-2027-sales-and-trading-internships.top-search).
+**40 jobs free to read.** Updated December 31, 2026, once a day from employers' own career sites. [Search and filter](https://www.bellavego.com/internships/2027-summer/sales-trading?utm_source=github&utm_medium=list&utm_campaign=summer-2027-sales-and-trading-internships&utm_content=summer-2027-sales-and-trading-internships.top-search).
 
-**Get the ones that fit you by email, free.** [Make a free account](https://www.bellavego.com/sign-up?utm_source=github&utm_medium=list&utm_campaign=summer-2027-sales-and-trading-internships&utm_content=summer-2027-sales-and-trading-internships.top-account) with Google and say what you want: the work, the city, your class year. We email you new jobs that fit, and you can open every job here up to 3 days early. No card.
-
-Jump to: [Sales and trading (14)](#sales-and-trading-14) · [Hedge funds and quant (11)](#hedge-funds-and-quant-11) · [Master's and PhD roles (15)](#masters-and-phd-roles-15)
+**[Get new roles that fit you by email](https://www.bellavego.com/sign-up?utm_source=github&utm_medium=list&utm_campaign=summer-2027-sales-and-trading-internships&utm_content=summer-2027-sales-and-trading-internships.top-account).** Free account with Google, no card. You need it to apply.
 
 **Newest free jobs**
 
-- [2027 Summer Internship - Sector Analyst, Proprietary Research](https://www.bellavego.com/jobs/point72-2027-summer-internship-sector-analyst-proprietary-research-21de034?utm_source=github&utm_medium=list&utm_campaign=summer-2027-sales-and-trading-internships&utm_content=summer-2027-sales-and-trading-internships.top-free) · Point72 · New York, NY · posted Dec 18
-- [2027 Quantitative Research Intern](https://www.bellavego.com/jobs/schonfeld-2027-quantitative-research-intern-0e8238b?utm_source=github&utm_medium=list&utm_campaign=summer-2027-sales-and-trading-internships&utm_content=summer-2027-sales-and-trading-internships.top-free) · Schonfeld · Greenwich, CT · posted Dec 17
+- [2027 Summer Internship - Sector Analyst, Proprietary Research](https://www.bellavego.com/jobs/point72-2027-summer-internship-sector-analyst-proprietary-research-21de034?utm_source=github&utm_medium=list&utm_campaign=summer-2027-sales-and-trading-internships&utm_content=summer-2027-sales-and-trading-internships.top-free) · Point72 · New York, NY · $100K yearly rate · posted Dec 18
+- [2027 Quantitative Research Intern](https://www.bellavego.com/jobs/schonfeld-2027-quantitative-research-intern-0e8238b?utm_source=github&utm_medium=list&utm_campaign=summer-2027-sales-and-trading-internships&utm_content=summer-2027-sales-and-trading-internships.top-free) · Schonfeld · Greenwich, CT · $90K-$120K yearly rate · posted Dec 17
 - [Research Sales Internship: Summer 2027](https://www.bellavego.com/jobs/susquehanna-international-group-research-sales-internship-summer-2027-36924fe?utm_source=github&utm_medium=list&utm_campaign=summer-2027-sales-and-trading-internships&utm_content=summer-2027-sales-and-trading-internships.top-free) · Susquehanna International Group · New York, NY · posted Dec 16
-- [Quantitative Research Intern (BS/MS) - Summer 2027](https://www.bellavego.com/jobs/imc-trading-quantitative-research-intern-bs-ms-summer-2027-6db1c07?utm_source=github&utm_medium=list&utm_campaign=summer-2027-sales-and-trading-internships&utm_content=summer-2027-sales-and-trading-internships.top-free) · IMC Trading · Chicago, IL · posted Dec 15
-- [Quantitative Researcher Intern (New York) - Summer 2027](https://www.bellavego.com/jobs/d-e-shaw-quantitative-researcher-intern-new-york-summer-2027-9037370?utm_source=github&utm_medium=list&utm_campaign=summer-2027-sales-and-trading-internships&utm_content=summer-2027-sales-and-trading-internships.top-free) · D. E. Shaw · New York, NY · posted Dec 13
+- [Quantitative Research Intern (BS/MS) - Summer 2027](https://www.bellavego.com/jobs/imc-trading-quantitative-research-intern-bs-ms-summer-2027-6db1c07?utm_source=github&utm_medium=list&utm_campaign=summer-2027-sales-and-trading-internships&utm_content=summer-2027-sales-and-trading-internships.top-free) · IMC Trading · Chicago, IL · $250K yearly rate · posted Dec 15
+- [Quantitative Researcher Intern (New York) - Summer 2027](https://www.bellavego.com/jobs/d-e-shaw-quantitative-researcher-intern-new-york-summer-2027-9037370?utm_source=github&utm_medium=list&utm_campaign=summer-2027-sales-and-trading-internships&utm_content=summer-2027-sales-and-trading-internships.top-free) · D. E. Shaw · New York, NY · $300K yearly rate · posted Dec 13
 
-**Every job on this list is free today.** With a free account you see the next ones up to 3 days before they open here: [see today's roles](https://www.bellavego.com/internships/2027-summer/sales-trading?utm_source=github&utm_medium=list&utm_campaign=summer-2027-sales-and-trading-internships&utm_content=summer-2027-sales-and-trading-internships.top-new). Sign in with Google, no card.
+Jump to: [Sales and trading (14)](#sales-and-trading-14) · [Hedge funds and quant (11)](#hedge-funds-and-quant-11) · [Master's and PhD roles (15)](#masters-and-phd-roles-15)
 
 **Closest lists:** [Quant Internships and New Grad Jobs 2027](https://github.com/bellavego/quant-internships-new-grad-2027) · [Summer 2027 Private Equity, Hedge Fund and Asset Management Internships](https://github.com/bellavego/summer-2027-private-equity-internships) · [Summer 2027 Finance Internships in New York City](https://github.com/bellavego/summer-2027-finance-internships-nyc) · [Summer 2027 Asset Management and Equity Research Internships](https://github.com/bellavego/summer-2027-asset-management-internships) · [Summer 2028 Private Equity, Hedge Fund and Asset Management Internships](https://github.com/bellavego/summer-2028-private-equity-internships)
 
 **Want more than this list?** [Every summer 2027 finance and law internship on our board](https://github.com/bellavego/summer-2027-internships-finance-law).
+
+MBA programs are left out, and master's and PhD roles have their own section.
 
 **Graduating in 2028?** [Summer 2027 finance internships still open](https://www.bellavego.com/summer-2027-tracker?utm_source=github&utm_medium=list&utm_campaign=summer-2027-sales-and-trading-internships&utm_content=summer-2027-sales-and-trading-internships.tracker-2027): MBA and PhD programs left out, with days open, closing dates and graduation rules.
 
@@ -30,7 +30,7 @@ Jump to: [Sales and trading (14)](#sales-and-trading-14) · [Hedge funds and qua
 
 **Other lists.** Finance: [Summer 2027 internships](https://github.com/bellavego/summer-2027-internships-finance-law), [Summer 2028 internships](https://github.com/bellavego/summer-2028-finance-internships), [First jobs](https://github.com/bellavego/finance-new-grad-2027). Law: [1L summer 2027](https://github.com/bellavego/1l-summer-associate-2027), [1L and 2L summer associate programs](https://github.com/bellavego/law-summer-associate-2027), [Legal internships](https://github.com/bellavego/summer-2027-legal-internships). Real estate: [Summer 2027 internships](https://github.com/bellavego/summer-2027-real-estate-internships), [Internships and first jobs](https://github.com/bellavego/real-estate-internships-entry-level).
 
-**Know a role that is missing, or one that has closed?** [Tell us here](https://github.com/bellavego/summer-2027-sales-and-trading-internships/issues/new?title=Missing%20or%20closed%20role&body=Link%20to%20the%20posting%3A%20). If this list helps, star it so you can find it again.
+**Know a role that is missing, or one that has closed?** [Tell us here](https://github.com/bellavego/summer-2027-sales-and-trading-internships/issues/new?title=Missing%20or%20closed%20role&body=Link%20to%20the%20posting%3A%20).
 
 ## Sales and trading (14)
 
@@ -118,4 +118,4 @@ Membership adds the newest roles, 3 days before they are free here, and up to tw
 - [All lists](https://github.com/bellavego?tab=repositories)
 
 ---
-Maintained by [BellAveGo](https://www.bellavego.com?utm_source=github&utm_medium=list&utm_campaign=summer-2027-sales-and-trading-internships&utm_content=summer-2027-sales-and-trading-internships.footer), a job board for finance, law and real estate. Star this list to find it again. Wrong tag or a closed role? [Tell us in an issue](https://github.com/bellavego/summer-2027-sales-and-trading-internships/issues/new).
+Maintained by [BellAveGo](https://www.bellavego.com?utm_source=github&utm_medium=list&utm_campaign=summer-2027-sales-and-trading-internships&utm_content=summer-2027-sales-and-trading-internships.footer), a job board for finance, law and real estate. Wrong tag or a closed role? [Tell us in an issue](https://github.com/bellavego/summer-2027-sales-and-trading-internships/issues/new).
