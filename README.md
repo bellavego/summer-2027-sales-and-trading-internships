@@ -113,11 +113,11 @@ Membership adds the newest roles, 3 days before they are free here, and up to tw
 - [Summer 2027 Finance Internships in California](../../../summer-2027-finance-internships-california)
 - [Summer 2027 Finance Internships in Texas](../../../summer-2027-finance-internships-texas)
 - [Summer 2027 Finance Internships in Chicago](../../../summer-2027-finance-internships-chicago)
+- [Summer 2027 Finance Internships in Florida](../../../summer-2027-finance-internships-florida)
 - [Summer 2027 Asset Management and Equity Research Internships](../../../summer-2027-asset-management-internships)
 - [Summer 2027 Finance Internships and Law Internships](../../../summer-2027-internships-finance-law)
 - [Summer 2027 Legal Internships](../../../summer-2027-legal-internships)
 - [Summer 2027 Legal Internships in California](../../../summer-2027-legal-internships-california)
-- [Summer 2027 Legal Internships in New York City](../../../summer-2027-legal-internships-nyc)
 - [All lists](https://github.com/bellavego?tab=repositories)
 
 ---
