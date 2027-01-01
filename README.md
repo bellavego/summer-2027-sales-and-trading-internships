@@ -20,17 +20,11 @@ Jump to: [Sales and trading (14)](#sales-and-trading-14) · [Hedge funds and qua
 
 **Want more than this list?** [Every summer 2027 finance and law internship on our board](https://github.com/bellavego/summer-2027-internships-finance-law).
 
+**Other lists.** Finance: [Summer 2027 internships](https://github.com/bellavego/summer-2027-internships-finance-law), [Summer 2028 internships](https://github.com/bellavego/summer-2028-finance-internships), [First jobs](https://github.com/bellavego/finance-new-grad-2027). Law: [1L summer 2027](https://github.com/bellavego/1l-summer-associate-2027), [1L and 2L summer associate programs](https://github.com/bellavego/law-summer-associate-2027), [Legal internships](https://github.com/bellavego/summer-2027-legal-internships). Real estate: [Summer 2027 internships](https://github.com/bellavego/summer-2027-real-estate-internships), [Internships and first jobs](https://github.com/bellavego/real-estate-internships-entry-level).
+
 MBA programs are left out, and master's and PhD roles have their own section.
 
 **Graduating in 2028?** [Summer 2027 finance internships still open](https://www.bellavego.com/summer-2027-tracker?utm_source=github&utm_medium=list&utm_campaign=summer-2027-sales-and-trading-internships&utm_content=summer-2027-sales-and-trading-internships.tracker-2027): MBA and PhD programs left out, with days open, closing dates and graduation rules.
-
-**41 open postings from 24 employers on our board** (40 different jobs; some are posted once per office).
-
-**Employers with the most open roles:** Susquehanna International Group (7), D. E. Shaw (3), IMC Trading (3), PIMCO (3), Federal Home Loan Bank of Dallas (2), Five Rings (2). 27 postings state pay.
-
-**Other lists.** Finance: [Summer 2027 internships](https://github.com/bellavego/summer-2027-internships-finance-law), [Summer 2028 internships](https://github.com/bellavego/summer-2028-finance-internships), [First jobs](https://github.com/bellavego/finance-new-grad-2027). Law: [1L summer 2027](https://github.com/bellavego/1l-summer-associate-2027), [1L and 2L summer associate programs](https://github.com/bellavego/law-summer-associate-2027), [Legal internships](https://github.com/bellavego/summer-2027-legal-internships). Real estate: [Summer 2027 internships](https://github.com/bellavego/summer-2027-real-estate-internships), [Internships and first jobs](https://github.com/bellavego/real-estate-internships-entry-level).
-
-**Know a role that is missing, or one that has closed?** [Tell us here](https://github.com/bellavego/summer-2027-sales-and-trading-internships/issues/new?title=Missing%20or%20closed%20role&body=Link%20to%20the%20posting%3A%20).
 
 ## Sales and trading (14)
 
@@ -86,6 +80,14 @@ MBA programs are left out, and master's and PhD roles have their own section.
 | [Susquehanna International Group](https://www.bellavego.com/firms/susquehanna-international-group/2027-summer?utm_source=github&utm_medium=list&utm_campaign=summer-2027-sales-and-trading-internships&utm_content=summer-2027-sales-and-trading-internships.firm) | [Quantitative Research Internship - PhD: Summer 2027](https://www.bellavego.com/jobs/susquehanna-international-group-quantitative-research-internship-phd-summer-2027-09412bf?utm_source=github&utm_medium=list&utm_campaign=summer-2027-sales-and-trading-internships&utm_content=summer-2027-sales-and-trading-internships.role) | New York, NY |  | Jun 29 | [Apply](https://www.bellavego.com/jobs/susquehanna-international-group-quantitative-research-internship-phd-summer-2027-09412bf?utm_source=github&utm_medium=list&utm_campaign=summer-2027-sales-and-trading-internships&utm_content=summer-2027-sales-and-trading-internships.apply) |
 | [Susquehanna International Group](https://www.bellavego.com/firms/susquehanna-international-group/2027-summer?utm_source=github&utm_medium=list&utm_campaign=summer-2027-sales-and-trading-internships&utm_content=summer-2027-sales-and-trading-internships.firm) | [Quantitative Systematic Trading Internship - Master's: Summer 2027](https://www.bellavego.com/jobs/susquehanna-international-group-quantitative-systematic-trading-internship-master-s-summer-2027-183be4f?utm_source=github&utm_medium=list&utm_campaign=summer-2027-sales-and-trading-internships&utm_content=summer-2027-sales-and-trading-internships.role) | New York, NY |  | Jun 29 | [Apply](https://www.bellavego.com/jobs/susquehanna-international-group-quantitative-systematic-trading-internship-master-s-summer-2027-183be4f?utm_source=github&utm_medium=list&utm_campaign=summer-2027-sales-and-trading-internships&utm_content=summer-2027-sales-and-trading-internships.apply) |
 | [Susquehanna International Group](https://www.bellavego.com/firms/susquehanna-international-group/2027-summer?utm_source=github&utm_medium=list&utm_campaign=summer-2027-sales-and-trading-internships&utm_content=summer-2027-sales-and-trading-internships.firm) | [Quantitative Systematic Trading Internship - PhD: Summer 2027](https://www.bellavego.com/jobs/susquehanna-international-group-quantitative-systematic-trading-internship-phd-summer-2027-8a1117e?utm_source=github&utm_medium=list&utm_campaign=summer-2027-sales-and-trading-internships&utm_content=summer-2027-sales-and-trading-internships.role) | New York, NY |  | Jun 29 | [Apply](https://www.bellavego.com/jobs/susquehanna-international-group-quantitative-systematic-trading-internship-phd-summer-2027-8a1117e?utm_source=github&utm_medium=list&utm_campaign=summer-2027-sales-and-trading-internships&utm_content=summer-2027-sales-and-trading-internships.apply) |
+
+## This list in numbers
+
+**41 open postings from 24 employers on our board** (40 different jobs; some are posted once per office).
+
+**Employers with the most open roles:** Susquehanna International Group (7), D. E. Shaw (3), IMC Trading (3), PIMCO (3), Federal Home Loan Bank of Dallas (2), Five Rings (2). 27 postings state pay.
+
+**Know a role that is missing, or one that has closed?** [Tell us here](https://github.com/bellavego/summer-2027-sales-and-trading-internships/issues/new?title=Missing%20or%20closed%20role&body=Link%20to%20the%20posting%3A%20).
 
 ## How to read this list
 
