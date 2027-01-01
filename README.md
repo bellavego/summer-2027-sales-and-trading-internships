@@ -2,7 +2,7 @@
 
 Summer 2027 internships still open in sales and trading, at trading firms and at hedge funds, for current juniors (class of 2028).
 
-**40 jobs free to read.** Updated December 31, 2026, once a day from employers' own career sites. [Search and filter](https://www.bellavego.com/internships/2027-summer/sales-trading?utm_source=github&utm_medium=list&utm_campaign=summer-2027-sales-and-trading-internships&utm_content=summer-2027-sales-and-trading-internships.top-search).
+**40 jobs free to read.** Updated January 1, 2027, once a day from employers' own career sites. [Search and filter](https://www.bellavego.com/internships/2027-summer/sales-trading?utm_source=github&utm_medium=list&utm_campaign=summer-2027-sales-and-trading-internships&utm_content=summer-2027-sales-and-trading-internships.top-search).
 
 **[Get new roles that fit you by email](https://www.bellavego.com/sign-up?utm_source=github&utm_medium=list&utm_campaign=summer-2027-sales-and-trading-internships&utm_content=summer-2027-sales-and-trading-internships.top-account).** Free account with Google, no card. You need it to apply.
 
